@@ -9,6 +9,13 @@
 
 const blogManifest = [
   {
+    title: "The Money Has to Leave: Payouts and the Hold You Don't Have",
+    date: "2026-12-15",
+    slug: "ledger-payouts-hold",
+    excerpt: "Rina withdraws Rp500,000 to her account at another bank. Between the tap and the bank's notification, where is the money? Three ways to hold money when your ledger has no hold, the design document that was wrong about its own account, and the fraud rule that froze people for cashing out.",
+    file: "/blogs/2026-12-15-ledger-pt-7.md"
+  },
+  {
     title: "When Things Break, and How You Know",
     date: "2026-11-23",
     slug: "ledger-when-things-break",
