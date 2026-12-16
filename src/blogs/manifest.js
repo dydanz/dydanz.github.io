@@ -9,6 +9,13 @@
 
 const blogManifest = [
   {
+    title: "Four Banks, Four Dialects: Translating at the Edge",
+    date: "2026-12-16",
+    slug: "ledger-four-banks-dialects",
+    excerpt: "Every bank says the same five things in its own language. Why each one gets its own translator, the one bit that decides everything after a call, a handshake that must never run twice, and an eight-character ID that could have marked an unpaid transfer as paid.",
+    file: "/blogs/2026-12-16-ledger-pt-8.md"
+  },
+  {
     title: "The Money Has to Leave: Payouts and the Hold You Don't Have",
     date: "2026-12-15",
     slug: "ledger-payouts-hold",
