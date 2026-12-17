@@ -9,6 +9,13 @@
 
 const blogManifest = [
   {
+    title: "\"Unknown\" Is an Answer: Retries, Inquiries and the Double Payment You Must Not Make",
+    date: "2026-12-17",
+    slug: "ledger-unknown-is-an-answer",
+    excerpt: "Rina's withdrawal times out. The easy fix, trying another bank, is how she gets paid twice. When a payment system may retry, when it must only ask, what it does when asking runs out, and the bank that changed its mind after we had moved on.",
+    file: "/blogs/2026-12-17-ledger-pt-9.md"
+  },
+  {
     title: "Four Banks, Four Dialects: Translating at the Edge",
     date: "2026-12-16",
     slug: "ledger-four-banks-dialects",
