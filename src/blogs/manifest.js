@@ -9,6 +9,13 @@
 
 const blogManifest = [
   {
+    title: "A Promise No Single Bank Can Break: The SLA Report That Failed Three Times",
+    date: "2026-12-26",
+    slug: "ledger-sla-report",
+    excerpt: "You can promise a transfer time that doesn't depend on any one bank, for routing and for definite failures. You can't for an answer the bank is still holding. How I wrote down which part is which, broke each bank eleven different ways to prove it, and failed three times before it held.",
+    file: "/blogs/2026-12-26-ledger-pt-11.md"
+  },
+  {
     title: "Which Bank Gets Rina's Money? Measure, Shadow, Then Act",
     date: "2026-12-25",
     slug: "ledger-routing-measure-shadow-act",
