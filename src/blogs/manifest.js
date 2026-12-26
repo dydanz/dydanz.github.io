@@ -9,6 +9,13 @@
 
 const blogManifest = [
   {
+    title: "Which Bank Gets Rina's Money? Measure, Shadow, Then Act",
+    date: "2026-12-25",
+    slug: "ledger-routing-measure-shadow-act",
+    excerpt: "Choosing a bank is a money decision. How I replaced a router that always picked the same bank: measure the old one first, run the new one silently beside it for 12,003 transfers, explain every difference, and only then let it act. Plus fees, client pins, and the escape route that led back to the same broken bank.",
+    file: "/blogs/2026-12-25-ledger-pt-10.md"
+  },
+  {
     title: "\"Unknown\" Is an Answer: Retries, Inquiries and the Double Payment You Must Not Make",
     date: "2026-12-17",
     slug: "ledger-unknown-is-an-answer",
