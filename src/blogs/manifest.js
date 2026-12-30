@@ -9,6 +9,13 @@
 
 const blogManifest = [
   {
+    title: "Who Touched the Money? Access, Audit and a Log You Can't Quietly Edit",
+    date: "2026-12-30",
+    slug: "ledger-iam-access-audit",
+    excerpt: "The ledger proves what happened to the money. Access control has to prove who was allowed to make it happen, and when that changed. One guard on every route, a cache that may only lag in the safe direction, and an audit log where an edited row gives itself away.",
+    file: "/blogs/2026-12-30-ledger-pt-12.md"
+  },
+  {
     title: "A Promise No Single Bank Can Break: The SLA Report That Failed Three Times",
     date: "2026-12-26",
     slug: "ledger-sla-report",
