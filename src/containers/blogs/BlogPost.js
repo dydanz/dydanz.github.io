@@ -11,6 +11,15 @@ import blogManifest from "../../blogs/manifest";
 import "./Blog.scss";
 import StyleContext from "../../contexts/StyleContext";
 
+// Diagrams come in pairs, name-light.gif and name-dark.gif. Posts link the light one.
+function PostImage({src, alt, title}) {
+  const {isDark} = useContext(StyleContext);
+  const themedSrc = isDark ? src.replace(/-light\.gif$/, "-dark.gif") : src;
+  return <img src={themedSrc} alt={alt} title={title} />;
+}
+
+const markdownComponents = {img: PostImage};
+
 function BlogPostContent() {
   const {slug} = useParams();
   const history = useHistory();
@@ -54,7 +63,7 @@ function BlogPostContent() {
       <div className={isDark ? "blog-post-content dark-mode" : "blog-post-content"}>
         <p className="blog-post-meta">{post.date}</p>
         <h1 className="blog-post-title">{post.title}</h1>
-        {loading ? <p>Loading...</p> : <ReactMarkdown remarkPlugins={[remarkGfm]}>{content}</ReactMarkdown>}
+        {loading ? <p>Loading...</p> : <ReactMarkdown remarkPlugins={[remarkGfm]} components={markdownComponents}>{content}</ReactMarkdown>}
       </div>
     </div>
   );

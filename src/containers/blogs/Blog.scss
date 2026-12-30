@@ -209,6 +209,12 @@
   color: $textColorDark;
 }
 
+/* Images inside blog posts */
+.blog-post-content img {
+  max-width: 100%;
+  height: auto;
+}
+
 /* Tables inside blog posts */
 .blog-post-content table {
   border-collapse: collapse;
